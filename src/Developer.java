@@ -9,11 +9,11 @@ class Laptop implements Computer {
 
     }
 }
-    class Desktop implements Computer{
+class Desktop implements Computer{
 
 
-        public void code() {
-            System.out.println("Coding in Desktop");
+    public void code() {
+        System.out.println("Coding in Desktop");
 
     }
 }
